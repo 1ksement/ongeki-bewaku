@@ -1,6 +1,3 @@
-*{
-    box-sizing: border-box;
-}
 body{
     background-color: gray;
 }
@@ -12,7 +9,7 @@ body{
     background-color:#363636;
     border-radius:10px;
     margin-bottom:0px;
-    aspect-ratio: 23.5/20;
+    aspect-ratio: 23/20;
 }
 .song-info{
     display:flex;
