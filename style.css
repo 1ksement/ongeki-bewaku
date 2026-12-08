@@ -92,13 +92,13 @@ hr{
 #best-songs{
     display: grid;
     gap: 10px;
-    grid-template-columns:repeat(5,1fr);
+    grid-template-columns:repeat(5,minmax(0,1fr));
     grid-template-rows:repeat(10,minmax(0,1fr));
 }
 #new-songs{
     display: grid;
     gap: 10px;
-    grid-template-columns:repeat(5,1fr);
+    grid-template-columns:repeat(5,minmax(0,1fr));
     grid-template-rows:repeat(2,minmax(0,1fr));
 }
 .song-card img{

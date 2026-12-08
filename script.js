@@ -8,7 +8,7 @@ function generate(url, id, numb,) {
         let list =document.getElementById(id);
         list.innerHTML = "";
         let Average=rows[0].split(",")[11];
-        for (let i = 1; i < numb; i++) {
+        for (let i = 0; i < numb; i++) {
             let cells = rows[i].split(",");
             console.log(cells[0],cells[1],cells[2],cells[3],cells[4],cells[5],cells[6]);
             let dfc;
@@ -76,7 +76,7 @@ let target;
 let filename;
 B.addEventListener("click", function() {
     let url="https://docs.google.com/spreadsheets/d/1T9r9c3Q2Rlies8tMrluHP3fDuPPzX3j14i8H-1PMa2Q/export?format=csv&gid=0";
-    generate(url, "best-songs", 51);
+    generate(url, "best-songs", 50);
     BS.style.display = "grid";
     NS.style.display = "none";
     bletter.style.display = "block";
@@ -86,7 +86,7 @@ B.addEventListener("click", function() {
 });
 N.addEventListener("click", function() {
     let url="https://docs.google.com/spreadsheets/d/1T9r9c3Q2Rlies8tMrluHP3fDuPPzX3j14i8H-1PMa2Q/export?format=csv&gid=799471834";
-    generate(url, "new-songs", 11);
+    generate(url, "new-songs", 10);
     BS.style.display = "none";
     NS.style.display = "grid";
     bletter.style.display = "none";
@@ -96,8 +96,8 @@ N.addEventListener("click", function() {
 });
 A.addEventListener("click", function() {
     let url=["https://docs.google.com/spreadsheets/d/1T9r9c3Q2Rlies8tMrluHP3fDuPPzX3j14i8H-1PMa2Q/export?format=csv&gid=0","https://docs.google.com/spreadsheets/d/1T9r9c3Q2Rlies8tMrluHP3fDuPPzX3j14i8H-1PMa2Q/export?format=csv&gid=799471834"];
-    generate(url[0], "best-songs", 51);
-    generate(url[1], "new-songs", 11);
+    generate(url[0], "best-songs", 50);
+    generate(url[1], "new-songs", 10);
     BS.style.display = "grid";
     NS.style.display = "grid";
     a.style.display = "flex";
