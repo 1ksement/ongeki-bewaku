@@ -108,10 +108,11 @@ A.addEventListener("click", function() {
 });
 let savebutton = document.getElementById("save-img");
 savebutton.addEventListener("click", function() {
+    let newwindow = window.open("", "_blank");
     html2canvas(target).then(function(canvas){
-        let link=document.createElement("a");
-        link.download=filename;
-        link.href=canvas.toDataURL("image/png")
-        link.click();
+        canvas.toBlob(function(blob) {
+        let imageURL = URL.createObjectURL(blob);
+        newwindow.location.href = imageURL;
+        });
     });
 });
