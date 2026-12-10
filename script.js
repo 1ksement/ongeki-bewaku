@@ -42,7 +42,7 @@ function generate(url, id, numb,) {
             <div class='song-card'>
                 <div class='song-info'>
                     <div class='song-details'>
-                        <h2 id=number>#${i}</h2>
+                        <h2 id=number>#${i+1}</h2>
                         <h1 id=dif>${cells[2]}</h1>
                         <h3 id=allow>▼</h3>                        
                         <h3 id=rate>${cells[5]}</h3>
@@ -57,7 +57,7 @@ function generate(url, id, numb,) {
                     </div>
                 </div>
                 <hr>
-                <h2 id=title>${cells[0]}</h2>
+                <h2 id=song-name>${cells[0]}</h2>
             </div>`;
         }
     }
