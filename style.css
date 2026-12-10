@@ -209,6 +209,9 @@ hr{
     #best-songs,#new-songs{
         grid-template-columns:repeat(5, minmax(1fr));
     }
+    #best-songs,#new-songs{
+        gap:2px;
+    }
     .song-card{
         width:57px;
     }
