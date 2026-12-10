@@ -216,18 +216,15 @@ hr{
         width:57px;
     }
     .song-card img{
-        width:30px;
-        height:30px;
+        width:35px;
+        height:35px;
         margin-top:9px;
     }
-    #number,#dif,#rate{
-    font-size: 6px;
-    }
-    #score{
-    font-size:6px;
+    #number,#dif,#rate,#score{
+    font-size: 5px;
     }
     #allow{
-    font-size: 4px;
+    font-size: 3px;
     }
     .Master,.Expert,.Lunatic{
         border-width:2px;
@@ -243,7 +240,10 @@ hr{
         margin-bottom:0px;
     }
     #song-name{
-        font-size:6px;
+        font-size:4px;
         margin-bottom:2px
+    }
+    #Bletter,#Nletter{
+        font-size:20px;
     }
 }
