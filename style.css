@@ -201,30 +201,36 @@ hr{
 }
 @media(max-width:600px){
     .song-card{
-    padding-top:4px;
-    padding-bottom:0px;
-    padding-left:5px;
-    padding-right:5px;
+        padding-top:4px;
+        padding-bottom:0px;
+        padding-left:5px;
+        padding-right:5px;
     }
     #best-songs,#new-songs{
-        grid-template-columns:repeat(5, minmax(1fr));
+        grid-template-columns:repeat(5, minmax(0,1fr));
     }
     #best-songs,#new-songs{
-        gap:2px;
+        gap:3px;
     }
     .song-card{
-        width:57px;
+        width:55px;
     }
     .song-card img{
-        width:35px;
-        height:35px;
+        width:30px;
+        height:30px;
         margin-top:9px;
     }
-    #number,#dif,#rate,#score{
-    font-size: 5px;
+    #number{
+        font-size:5px;
+    }
+    #dif,#rate,#score{
+        font-size: 5px;
+        align-self:center;
+        line-height:1;
+        background-color:red;
     }
     #allow{
-    font-size: 3px;
+        font-size: 3px;
     }
     .Master,.Expert,.Lunatic{
         border-width:2px;

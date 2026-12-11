@@ -109,10 +109,22 @@ A.addEventListener("click", function() {
 let savebutton = document.getElementById("save-img");
 savebutton.addEventListener("click", function() {
     let newwindow = window.open("", "_blank");
-    html2canvas(target).then(function(canvas){
-        canvas.toBlob(function(blob) {
-        let imageURL = URL.createObjectURL(blob);
-        newwindow.location.href = imageURL;
+    console.log("幅：" + target.offsetWidth);
+    console.log("高さ：" + target.offsetHeight);
+
+    html2canvas(target,{
+        scale:1,
+        onclone: function(clonedDoc) {
+            let clonedTarget = clonedDoc.getElementById(target.id);
+            console.log("複製後の幅：" + clonedTarget.offsetWidth);
+            console.log("複製後の高さ：" + clonedTarget.offsetHeight);
+        }
+        }).then(function(canvas){
+            console.log("画像の幅：" + canvas.width);
+            console.log("画像の高さ：" + canvas.height);
+            canvas.toBlob(function(blob) {
+            let imageURL = URL.createObjectURL(blob);
+            newwindow.location.href = imageURL;
+            });
         });
-    });
 });
