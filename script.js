@@ -57,7 +57,9 @@ function generate(url, id, numb) {
         list.innerHTML = "";
         for (let i = 1; i < numb; i++) {
             let cells = rows[i];
-            console.log(cells[0],cells[2],cells[5],cells[3],cells[4],cells[6],cells[1]);
+            let cut=cells[2];
+            cut=cut.replaceAll(",","");
+            console.log(cells[0],cut,cells[5],cells[3],cells[4],cells[6],cells[1]);
             const song = music.find(function(item) {
             return item.title === cells[0];
             });
@@ -106,7 +108,7 @@ function generate(url, id, numb) {
                     </div> 
                     <div class='song-jacket'>
                         <img class=${dfc} src=${getJacket(song)} alt="ジャケット" onerror="this.src='NoImage.webp'"> 
-                        <h3 id=score>${cells[2]}</h3>
+                        <h3 id=score>${cut}</h3>
                     </div>
                 </div>
                 <hr>
